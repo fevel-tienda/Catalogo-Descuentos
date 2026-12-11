@@ -53,8 +53,8 @@ body{font-family:'Helvetica Neue',Arial,sans-serif;background:#ffffff;color:#1a1
                    cursor:pointer;transition:.15s}
 .card-tallas span.active-filter{background:#1a1a1a;color:#fff}
 .card-tallas span.dim{display:none}
-.card-precio{color:#1a1a1a;font-weight:800;font-size:18px}
-.card-precio .antes{color:#aaa;text-decoration:line-through;font-weight:400;font-size:16px;margin-left:20px}
+.card-precio{color:#1a1a1a;font-weight:800;font-size:18px;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:20px}
+.card-precio .antes{color:#aaa;text-decoration:line-through;font-weight:400;font-size:16px;margin-left:0}
 .card-precio .pendiente{color:#c9a227}
 .pct-tag{display:inline-block;background:#d32f2f;color:#fff;font-size:17px;font-weight:800;padding:3px 10px;border-radius:6px;margin-left:24px;vertical-align:middle}
 .modal-ref .pct-tag{font-size:22px;padding:4px 12px;border-radius:7px;margin-left:26px}
@@ -160,6 +160,13 @@ footer{text-align:center;padding:24px;font-size:11px;color:#999;border-top:1px s
   .modal-box{max-width:100%}
   .modal-ref{font-size:19px}
   .modal-precio{font-size:23px}
+  /* Tarjeta en celular: referencia y etiqueta del % en la misma línea; precios sin cortarse */
+  .card-ref{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:nowrap;font-size:15px}
+  .card-ref .pct-tag{font-size:14px;padding:2px 8px;margin-left:0;flex-shrink:0}
+  .card-precio{font-size:17px;column-gap:8px}
+  .card-precio .antes{font-size:14px}
+  .modal-ref .pct-tag{font-size:16px;padding:3px 9px;margin-left:12px}
+  .modal-precio .antes{font-size:17px;margin-left:12px}
 }
 </style>
 </head>
